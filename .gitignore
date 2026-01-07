@@ -36,6 +36,12 @@ ENV/
 .venv/
 .env/
 
+# Файлы конфигурации с секретами
+.env
+.env.local
+.env.production
+.env.staging
+
 # Отчеты (генерируются автоматически)
 reports/
 

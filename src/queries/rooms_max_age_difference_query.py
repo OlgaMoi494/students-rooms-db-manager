@@ -2,8 +2,7 @@ from .base_query import BaseQuery
 
 
 class RoomsMaxAgeDifferenceQuery(BaseQuery):
-    
-    def get_query(self):
+    def get_query(self) -> str:
         return """
         SELECT
             r.id room_id,
@@ -16,4 +15,3 @@ class RoomsMaxAgeDifferenceQuery(BaseQuery):
             ORDER BY age_difference DESC
             LIMIT 5
         """
-        
