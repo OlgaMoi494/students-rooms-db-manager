@@ -172,7 +172,7 @@ The program uses **EXPLAIN ANALYZE** for detailed analysis:
   ],
   "max_age_difference": [
     {
-      "room_id": 123 
+      "room_id": 123
       "room_name": "Room #123",
       "age_difference": 8.5
     }

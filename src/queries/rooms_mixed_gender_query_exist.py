@@ -2,8 +2,7 @@ from .base_query import BaseQuery
 
 
 class RoomMixedGenderQueryExist(BaseQuery):
-
-    def get_query(self):
+    def get_query(self) -> str:
         return """
             SELECT r.id, r.name
             FROM rooms r

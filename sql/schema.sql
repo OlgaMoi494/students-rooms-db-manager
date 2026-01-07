@@ -9,8 +9,8 @@ CREATE TABLE rooms (
 CREATE TABLE students (
     id INT PRIMARY KEY,
     name TEXT,
-    birthday TIMESTAMP, 
+    birthday TIMESTAMP,
     sex CHAR(1) CHECK (sex IN ('M', 'F')),
     room_id INT,
-    FOREIGN KEY (room_id) REFERENCES rooms(id) 
+    FOREIGN KEY (room_id) REFERENCES rooms(id)
 );
